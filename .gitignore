@@ -1,0 +1,33 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+ENV/
+.env
+
+# IDE/editor settings
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Flask instance folder and databases
+instance/
+*.db
+*.sqlite3
+
+# Logs and files
+*.log
+
+# Build artefacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Test coverage
+.coverage
+htmlcov/

@@ -1,0 +1,84 @@
+/* Premium dark theme with glassmorphism and smooth transitions */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #0d0d0d, #1a1a2e);
+  color: #e0e0e0;
+  overflow-x: hidden;
+}
+
+/* Container for the notes */
+#notes-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.note-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  padding: 1rem 1.2rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.note-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}
+.note-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: #fff;
+}
+.note-meta {
+  font-size: 0.85rem;
+  color: #aaa;
+  margin-bottom: 0.6rem;
+}
+.note-summary {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #ddd;
+  max-height: 6rem;
+  overflow: hidden;
+}
+
+.button {
+  background: linear-gradient(45deg, #ff7e5f, #feb47b);
+  border: none;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.1s;
+}
+.button:hover {
+  background: linear-gradient(45deg, #ff9472, #ffca85);
+}
+.button:active {
+  transform: scale(0.97);
+}
+
+/* Spinner */
+#spinner {
+  border: 4px solid rgba(255,255,255,0.2);
+  border-top: 4px solid #ff7e5f;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  animation: spin 1s linear infinite;
+  margin: 2rem auto;
+  display: none;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  #notes-container { padding: 1rem; grid-template-columns: 1fr; }
+}
